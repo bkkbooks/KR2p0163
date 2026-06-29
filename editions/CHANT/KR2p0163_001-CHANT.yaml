@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0163/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 楚竹書六魯邦大旱魯邦大旱哀公謂孔子子不為我圖之孔子對曰邦大旱毋乃失諸刑與德乎唯正刑與德哀公曰庶民以我不知以說之事鬼也若之何哉孔子曰庶民知說之事鬼也不知刑與德汝毋愛珪璧幣帛於山川正刑與德以事上天鬼神感之大旱必止矣公曰善哉孔子出遇子貢曰賜爾聞巷路之言毋乃謂丘之對非歟子貢曰否抑吾子乃重命其歟若夫正刑與德以事上天此是哉若夫毋愛珪璧幣帛於山川毋乃不可夫山石以為膚木以為民如天不雨石將焦木將死其欲雨有甚於我又必待乎命乎夫川水以為膚魚以為民如天不雨水將涸魚將死其欲雨有甚於我何必祠乎命乎孔子曰鳴呼賜也我告爾命也者君子以為文庶民以為神如不命王公豈不養任糧肉哉抑無如庶民何
+  hash: sha256:3e434b107ddd2bcab89d53597e8e36c57ab5acb6e4ed5004eec5993996c3ebd5
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0163_CHANT_001-1a.1-h}
+metadata:
+  title: 魯邦大旱
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0163.xml
+hash: sha256:418a9a18b40b0355eb3cfc6710492044c62861511e536a4d96c0de615ade5e51
