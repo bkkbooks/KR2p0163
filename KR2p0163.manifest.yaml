@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2p0163_001.yaml, hash: 'sha256:0fd9a55b8ac30e627e779c5e5249a7a052e1dc74de1f0abb938285d2639df757'}
+  - {seq: 1, filename: KR2p0163_001.yaml, hash: 'sha256:418a9a18b40b0355eb3cfc6710492044c62861511e536a4d96c0de615ade5e51'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0163_001.markers.yaml, hash: 'sha256:cc5ed388ed27ca238e1a41e1cbc7118d0f185c90fcbfdafe49d860b5a21f7290'}
+  - {seq: 1, role: markers, filename: assets/KR2p0163_001.markers.yaml, hash: 'sha256:c3e17afa777867132d4929954a147fab95f204888564ff697a7d38e395e7557a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -30,7 +30,4 @@ table_of_contents:
   label: 楚竹書六魯邦大旱
   type: section
   level: 1
-hash: sha256:4533d8e9944c87d4dc9f63286dae2063483f3b8f751c846ae5f3fbb6a70580cc
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:5cf1d2ec82c9e924b4d06ba37bffe637949c82abea4a4cfaf0702bc9d3249362
