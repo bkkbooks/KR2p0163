@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR2p0163/v1
 canonical_location: https://kanripo.org/bkk/KR2p0163/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 魯邦大旱
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR2p0163_001.yaml, hash: 'sha256:418a9a18b40b0355eb3cfc6710492044c62861511e536a4d96c0de615ade5e51'}
+  - {seq: 1, filename: KR2p0163_001.yaml, hash: 'sha256:740d6da0749282b184d8a9d8f73d2db3aea789134b7cdac885ac33f0240414e2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR2p0163_001.markers.yaml, hash: 'sha256:c3e17afa777867132d4929954a147fab95f204888564ff697a7d38e395e7557a'}
+  - {seq: 1, role: markers, filename: assets/KR2p0163_001.markers.yaml, hash: 'sha256:e733b43749c9b02407f67772f8ba3b609dc19c007aad5781fd2684f28ceb4c19'}
 table_of_contents:
 - ref:
     seq: 1
@@ -30,4 +30,7 @@ table_of_contents:
   label: 楚竹書六魯邦大旱
   type: section
   level: 1
-hash: sha256:5cf1d2ec82c9e924b4d06ba37bffe637949c82abea4a4cfaf0702bc9d3249362
+hash: sha256:be42016b7cc1c1af4672fdc217db232b711263ec70c7ce2958dcdddea69cd713
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
